@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#075e54" />
+    <title>Hi-Tech Institute of Technology — Campus Connect</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <aside class="sidebar">
+        <div class="brand-row">
+          <div class="brand-mark" aria-hidden="true"><span>c</span></div>
+          <div><div class="brand-name">campus<span>connect</span></div><div class="brand-caption">STUDENT HELP DESK</div></div>
+          <button class="icon-button menu-button" aria-label="More options">···</button>
+        </div>
+
+        <section class="profile-card">
+          <div class="profile-top"><div class="bot-avatar large"><span>cc</span><i></i></div><div><div class="profile-name">Hi-Tech Assistant</div><div class="online-label"><span></span> Demo assistant</div></div></div>
+          <p>Your friendly guide to Hi-Tech Institute of Technology. Ask a question or choose a topic below.</p>
+          <div class="profile-meta"><span>🤖&nbsp; Automated support</span><span>⏱&nbsp; Replies instantly</span></div>
+        </section>
+
+        <div class="side-heading"><span>QUICK TOPICS</span><span class="topic-count">06</span></div>
+        <nav class="topic-list" aria-label="Quick topics">
+          <button class="topic-button active" data-question="What are the office hours?"><span class="topic-icon mint">◷</span><span>Office hours</span><span class="topic-arrow">↗</span></button>
+          <button class="topic-button" data-question="Tell me about admissions"><span class="topic-icon lilac">↗</span><span>Admissions</span><span class="topic-arrow">↗</span></button>
+          <button class="topic-button" data-question="How do I pay my fees?"><span class="topic-icon peach">₹</span><span>Fees &amp; payments</span><span class="topic-arrow">↗</span></button>
+          <button class="topic-button" data-question="What scholarships are available?"><span class="topic-icon yellow">☆</span><span>Scholarships</span><span class="topic-arrow">↗</span></button>
+          <button class="topic-button" data-question="Where can I find my timetable?"><span class="topic-icon blue">▦</span><span>Timetable</span><span class="topic-arrow">↗</span></button>
+          <button class="topic-button" data-question="How can I contact the college?"><span class="topic-icon rose">✉</span><span>Contact &amp; location</span><span class="topic-arrow">↗</span></button>
+        </nav>
+
+        <div class="sidebar-bottom"><div class="help-icon">?</div><div><strong>Need a person?</strong><p>Ask for the college office contact.</p></div><span class="bottom-chevron">›</span></div>
+        <div class="sidebar-foot"><span class="demo-dot"></span> MINI PROJECT DEMO <span class="foot-version">v1.0</span></div>
+      </aside>
+
+      <section class="chat-panel" aria-label="Chat with Campus Assistant">
+        <header class="chat-header">
+          <div class="header-person"><div class="bot-avatar"><span>cc</span><i></i></div><div><div class="header-name">Hi-Tech Assistant</div><div class="header-subtitle">College FAQ demo · Not connected to WhatsApp</div></div></div>
+          <div class="header-actions"><span class="secure-label"><span>●</span> LOCAL DEMO</span><button class="icon-button search-button" aria-label="Search chat">⌕</button><button class="icon-button more-button" aria-label="More chat options">···</button></div>
+        </header>
+
+        <div class="chat-scroll" id="chatScroll">
+          <div class="date-divider"><span></span><b>TODAY</b><span></span></div>
+          <div class="message-row incoming"><div class="mini-avatar">cc</div><div class="message-stack"><div class="bubble assistant-bubble"><div class="bubble-kicker">HI-TECH INSTITUTE <span>✦</span></div><p>Hey there! 👋<br />I’m your Hi-Tech Institute of Technology campus assistant. What can I help you with today?</p><div class="message-time">10:24 AM <span class="read-mark">✓</span></div></div></div></div>
+          <div class="welcome-card">
+            <div class="welcome-icon">✦</div>
+            <div><strong>Start with a popular question</strong><p>Tap one to get a quick answer</p></div>
+          </div>
+          <div class="suggestion-grid" id="suggestions">
+            <button class="suggestion" data-question="What are the office hours?"><span class="suggestion-emoji">🕘</span><span>Office hours</span><span class="suggestion-go">↗</span></button>
+            <button class="suggestion" data-question="How do I apply for admission?"><span class="suggestion-emoji">🎓</span><span>How to apply</span><span class="suggestion-go">↗</span></button>
+            <button class="suggestion" data-question="How do I pay my fees?"><span class="suggestion-emoji">💳</span><span>Fee payment</span><span class="suggestion-go">↗</span></button>
+            <button class="suggestion" data-question="Where can I find my timetable?"><span class="suggestion-emoji">📅</span><span>My timetable</span><span class="suggestion-go">↗</span></button>
+          </div>
+          <div class="message-row incoming initial-note"><div class="mini-avatar">cc</div><div class="message-stack"><div class="bubble assistant-bubble"><p>Or just type your question below — I’m here to help!</p><div class="message-time">10:24 AM <span class="read-mark">✓</span></div></div></div></div>
+          <div id="messages" aria-live="polite"></div>
+        </div>
+
+        <div class="composer-wrap">
+          <div class="composer-hint"><span class="hint-sparkle">✦</span> Ask me about campus life, academics, or student services</div>
+          <form class="composer" id="chatForm">
+            <button class="attach-button" type="button" aria-label="Add attachment" title="Attachments are not available in this demo">＋</button>
+            <input id="messageInput" type="text" maxlength="300" placeholder="Type your message…" autocomplete="off" aria-label="Type your message" />
+            <span class="input-divider"></span>
+            <button class="emoji-button" type="button" aria-label="Emoji">☺</button>
+            <button class="send-button" type="submit" aria-label="Send message"><span>Send</span><b>➤</b></button>
+          </form>
+          <div class="composer-footer"><span>Campus Connect can make mistakes. Verify important details with your college.</span><span>POWERED BY <b>CC</b></span></div>
+        </div>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
